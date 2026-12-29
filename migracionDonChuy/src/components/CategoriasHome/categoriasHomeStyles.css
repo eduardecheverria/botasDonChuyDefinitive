@@ -11,11 +11,14 @@
     text-align: center;
     font-weight: bold;
     color: var(--brown);
-    transition: transform .2s ease;
+    text-decoration: none;
+    display: block;
+    transition: transform .28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow .28s ease;
 }
 
 .category:hover {
     transform: translateY(-5px);
+    box-shadow: 0 10px 24px rgba(75, 36, 18, 0.1);
 }
 
 .category img {

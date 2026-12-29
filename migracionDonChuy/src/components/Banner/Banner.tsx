@@ -1,4 +1,5 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import './bannerStyles.css'
 import banner1 from '../../assets/01-hero-botas-sombrero-cinturon.png'
 import banner2 from '../../assets/02-hero-botas-sombrero-cinturon.jpeg'
@@ -58,7 +59,7 @@ const Banner = () => {
         </p>
 
         <div className="hero-buttons">
-          <a href="#destacados" className="btn">Ver productos</a>
+          <Link to="/productos" className="btn">Ver productos</Link>
           <a href="https://wa.me/522212536873" className="btn btn-outline">
             <i className="fa-brands fa-whatsapp"></i>
             Cotizar por WhatsApp

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import './footerStyles.css'
 
 const Footer = () => {
@@ -13,10 +14,10 @@ const Footer = () => {
 
         <div>
         <h3>Productos</h3>
-        <a href="#categorias">Botas</a>
-        <a href="#categorias">Sombreros</a>
-        <a href="#categorias">Camisas</a>
-        <a href="#categorias">Cinturones</a>
+        <Link to="/productos?categoria=botas">Botas</Link>
+        <Link to="/productos?categoria=sombreros">Sombreros</Link>
+        <Link to="/productos?categoria=camisas">Camisas</Link>
+        <Link to="/productos?categoria=cinturones">Cinturones</Link>
         </div>
 
         <div>
