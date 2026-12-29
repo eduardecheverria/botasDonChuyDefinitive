@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import './dosTiendasStyles.css'
 import botasDonChuyCard from '../../assets/02-botas-don-chuy-card.png'
 import reyProductosCard from '../../assets/03-el-rey-productos-vaqueros-card.png'
@@ -14,7 +15,7 @@ const DosTiendas = () => {
               Botas vaqueras para trabajo, hebillas, vestir y uso diario.
               Calidad, comodidad y estilo en cada paso.
             </p>
-            <a href="#categorias" className="btn btn-outline">Ver botas</a>
+            <Link to="/productos?categoria=botas" className="btn btn-outline">Ver botas</Link>
           </div>
 
           <img
@@ -31,7 +32,7 @@ const DosTiendas = () => {
               Sombreros, camisas, pantalones, cinturones y accesorios
               para completar tu look vaquero.
             </p>
-            <a href="#categorias" className="btn btn-outline">Ver productos</a>
+            <Link to="/productos?tienda=el-rey" className="btn btn-outline">Ver productos</Link>
           </div>
 
           <img
